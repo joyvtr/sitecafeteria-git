@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en" class="h-100" data-bs-theme="auto">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="">
+    <meta name="author" content="Mark Otto, Jacob Thornton, and Bootstrap contributors">
+    <meta name="generator" content="Astro v5.9.2">
+    <title>Gerenciador</title>
+    <link rel="canonical" href="https://getbootstrap.com/docs/5.3/examples/cover/">
+    <script src="/docs/5.3/assets/js/color-modes.js"></script>
+    <link href="/docs/5.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr">
+    <link rel="apple-touch-icon" href="/docs/5.3/assets/img/favicons/apple-touch-icon.png" sizes="180x180">
+    <link rel="icon" href="/docs/5.3/assets/img/favicons/favicon-32x32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="/docs/5.3/assets/img/favicons/favicon-16x16.png" sizes="16x16" type="image/png">
+    <link rel="manifest" href="/docs/5.3/assets/img/favicons/manifest.json">
+    <link rel="mask-icon" href="/docs/5.3/assets/img/favicons/safari-pinned-tab.svg" color="#712cf9">
+    <link rel="icon" href="/docs/5.3/assets/img/favicons/favicon.ico">
+    <meta name="theme-color" content="#712cf9">
+    <link href="cover.css" rel="stylesheet">
+    <link rel="stylesheet" href="/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/CSS/style_mercado.css">
+    <link rel="stylesheet" href="/CSS/style_index.css">
+
+    <style>
+        body {
+            background-image: url(IMG/brown.png);
+        }
+    </style>
+</head>
+
+<body class="d-flex h-100 text-center text-bg-dark">
+    <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+
+    </svg>
+
+    <div class="dropdown position-fixed bottom-0 end-0 mb-3 me-3 bd-mode-toggle">
+
+    </div>
+
+    <div class="cover-container d-flex w-100 h-100 p-3 mx-auto flex-column">
+
+        <header class="d-flex align-items-center justify-content-between bg-white px-4 py-3 rounded shadow">
+            <div class="fs-3 fw-bold text-dark">Myt's coffe</div>
+
+            <nav class="d-flex gap-4 fw-medium">
+                <a href="index.html" class="text-dark text-decoration-none hover:text-secondary">Home</a>
+                
+                <a href="carrinho.html" class="text-dark text-decoration-none hover:text-secondary">Carrinho</a>
+                <div class="dropdown">
+                    <a href="" class="text-dark text-decoration-none hover:text-secondary dropdown-toggle">
+                        Menu
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="padaria.html" class="dropdown-item">Padaria</a>
+                        <a href="cafeteria.html" class="dropdown-item">Cafeteria</a>
+                        <a href="menu.html" class="dropdown-item">Doceria</a>
+                    </div>
+                </div>
+
+            </nav>
+        </header>
+
+
+        <section class="py-5">
+            <div class="container px-4 px-lg-5 mt-5">
+                <div class="row gx-4 gx-lg-5 row-cols-2 row-cols-md-3 row-cols-xl-4 justify-content-center">
+
+
+                    <!-- Café Coado -->
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <img class="card-img-top" src="IMG/cafeteria/cafe-coado.jpg" alt="Café Coado" />
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <h5 class="fw-bolder">Café Coado</h5>
+                                    <span class="text-dark">R$ 8,00</span>
+                                </div>
+                            </div>
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                                <div class="text-center">
+                                    <a class="btn btn-outline-dark mt-auto" href="#"
+                                        onclick="adicionarAoCarrinho('Café Coado', 8.00, 'IMG/cafeteria/cafe-coado.jpg')">
+                                        Adicionar ao carrinho
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Café Gelado -->
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <img class="card-img-top" src="IMG/cafeteria/cafe-gelado.jpg" alt="Café Gelado" />
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <h5 class="fw-bolder">Café Gelado</h5>
+                                    <span class="text-dark">R$ 14,00</span>
+                                </div>
+                            </div>
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                                <div class="text-center">
+                                    <a class="btn btn-outline-dark mt-auto" href="#"
+                                        onclick="adicionarAoCarrinho('Café Gelado', 14.00, 'IMG/cafeteria/cafe-gelado.jpg')">
+                                        Adicionar ao carrinho
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cappuccino -->
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <img class="card-img-top" src="IMG/cafeteria/cappuccino.jpg" alt="Cappuccino" />
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <h5 class="fw-bolder">Cappuccino</h5>
+                                    <span class="text-dark">R$ 16,00</span>
+                                </div>
+                            </div>
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                                <div class="text-center">
+                                    <a class="btn btn-outline-dark mt-auto" href="#"
+                                        onclick="adicionarAoCarrinho('Cappuccino', 16.00, 'IMG/cafeteria/cappuccino.jpg')">
+                                        Adicionar ao carrinho
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Espresso -->
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <img class="card-img-top" src="IMG/cafeteria/pingado.jpg" alt="Espresso" />
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <h5 class="fw-bolder">Espresso</h5>
+                                    <span class="text-dark">R$ 7,00</span>
+                                </div>
+                            </div>
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                                <div class="text-center">
+                                    <a class="btn btn-outline-dark mt-auto" href="#"
+                                        onclick="adicionarAoCarrinho('Espresso', 7.00, 'IMG/cafeteria/pingado.jpg')">
+                                        Adicionar ao carrinho
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Frappuccino -->
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <img class="card-img-top" src="IMG/cafeteria/espresso.jpg" alt="Frappuccino" />
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <h5 class="fw-bolder">Frappuccino</h5>
+                                    <span class="text-dark">R$ 18,00</span>
+                                </div>
+                            </div>
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                                <div class="text-center">
+                                    <a class="btn btn-outline-dark mt-auto" href="#"
+                                        onclick="adicionarAoCarrinho('Frappuccino', 18.00, 'IMG/cafeteria/espresso.jpg')">
+                                        Adicionar ao carrinho
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Latte -->
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <img class="card-img-top" src="IMG/cafeteria/frappuccino.jpg" alt="Latte" />
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <h5 class="fw-bolder">Latte</h5>
+                                    <span class="text-dark">R$ 15,00</span>
+                                </div>
+                            </div>
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                                <div class="text-center">
+                                    <a class="btn btn-outline-dark mt-auto" href="#"
+                                        onclick="adicionarAoCarrinho('Latte', 15.00, 'IMG/cafeteria/frappuccino.jpg')">
+                                        Adicionar ao carrinho
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mocha -->
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <img class="card-img-top" src="IMG/cafeteria/latte.jpg" alt="Mocha" />
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <h5 class="fw-bolder">Mocha</h5>
+                                    <span class="text-dark">R$ 17,00</span>
+                                </div>
+                            </div>
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                                <div class="text-center">
+                                    <a class="btn btn-outline-dark mt-auto" href="#"
+                                        onclick="adicionarAoCarrinho('Mocha', 17.00, 'IMG/cafeteria/latte.jpg')">
+                                        Adicionar ao carrinho
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pingado -->
+                    <div class="col mb-5">
+                        <div class="card h-100">
+                            <img class="card-img-top" src="IMG/cafeteria/mocha.jpg" alt="Pingado" />
+                            <div class="card-body p-4">
+                                <div class="text-center">
+                                    <h5 class="fw-bolder">Pingado</h5>
+                                    <span class="text-dark">R$ 9,00</span>
+                                </div>
+                            </div>
+                            <div class="card-footer p-4 pt-0 border-top-0 bg-transparent">
+                                <div class="text-center">
+                                    <a class="btn btn-outline-dark mt-auto" href="#"
+                                        onclick="adicionarAoCarrinho('Pingado', 9.00, 'IMG/cafeteria/mocha.jpg')">
+                                        Adicionar ao carrinho
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+
+        </section>
+
+        <footer class="mt-auto text-white-50">
+            <p style="color: rgb(255, 255, 255);">
+                Entregas apartir de R$ 24,00!
+            </p>
+        </footer>
+    </div>
+    <script src="/docs/5.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        class="astro-vvvwv3sm"></script>
+</body>
+
+</html>

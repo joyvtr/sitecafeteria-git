@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="description" content="" />
+    <meta name="author" content="" />
+    <title>Mity's Coffe</title>
+    <!-- Favicon-->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+    <!-- Bootstrap icons-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" rel="stylesheet" />
+    <!-- Core theme CSS (includes Bootstrap)-->
+    <link rel="stylesheet" href="/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/dropdowMenu.css">
+
+    <style>
+        body {
+            background-image: url(IMG/background.png);
+            background-repeat: no-repeat;
+            background-size: 100%;
+        }
+    </style>
+</head>
+
+
+<body class="d-flex h-100 text-center text-bg-dark">
+    <svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+
+    </svg>
+
+    <div class="dropdown position-fixed bottom-0 end-0 mb-3 me-3 bd-mode-toggle">
+
+    </div>
+
+    <div class="cover-container d-flex w-100 h-100 p-3 mx-auto flex-column">
+
+
+        <header class="d-flex align-items-center justify-content-between bg-white px-4 py-3 rounded shadow">
+            <div class="fs-3 fw-bold text-dark">Myt's coffe</div>
+
+            <nav class="d-flex gap-4 fw-medium">
+                <a href="index.html" class="text-dark text-decoration-none hover:text-secondary">Home</a>
+                
+                <a href="carrinho.html" class="text-dark text-decoration-none hover:text-secondary">Carrinho</a>
+                <div class="dropdown">
+                    <a href="" class="text-dark text-decoration-none hover:text-secondary dropdown-toggle">
+                        Menu
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="padaria.html" class="dropdown-item">Padaria</a>
+                        <a href="cafeteria.html" class="dropdown-item">Cafeteria</a>
+                    </div>
+                </div>
+
+            </nav>
+        </header>
+
+         <!-- HERO -->
+    <section class="container py-5">
+        <div class="row align-items-center">
+
+            <div class="col-lg-6 text-start">
+                <h1 class="display-2 fw-bold" style="color: #ffebcd;">
+                    Mity's Coffee
+                </h1>
+
+                <p class="lead text-light mt-4">
+                    O melhor café artesanal da cidade.
+                    Experimente sabores únicos preparados com carinho,
+                    ingredientes selecionados e um ambiente aconchegante.
+                </p>
+
+                <div class="mt-4">
+                    <a href="cafeteria.html" class="btn btn-warning btn-lg me-3">
+                        Ver Cardápio
+                    </a>
+
+                    <a href="carrinho.html" class="btn btn-outline-light btn-lg">
+                        Meu Carrinho
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-lg-6 text-center">
+                <img src="IMG/cafeteria/cappuccino.jpg"
+                    class="img-fluid rounded shadow-lg"
+                    style="max-height: 500px; object-fit: cover;">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PRODUTOS -->
+    <section class="container py-5">
+
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Produtos em Destaque</h2>
+            <p class="text-light">
+                Conheça os favoritos dos nossos clientes
+            </p>
+        </div>
+
+        <div class="row gx-4 gy-4">
+
+            <!-- PRODUTO -->
+            <div class="col-md-6 col-xl-3">
+                <div class="card h-100 shadow">
+
+                    <img class="card-img-top"
+                        src="IMG/PãoBaguete.png"
+                        alt="Pão Baguete">
+
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Pão Baguete</h5>
+                        <p class="text-muted">R$ 12,00</p>
+                    </div>
+
+                    <div class="card-footer bg-white border-0 text-center pb-4">
+                        <a class="btn btn-dark"
+                            href="#"
+                            onclick="adicionarAoCarrinho('Pão Baguete', 12.00, 'IMG/PãoBaguete.png')">
+                            Adicionar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUTO -->
+            <div class="col-md-6 col-xl-3">
+                <div class="card h-100 shadow">
+
+                    <img class="card-img-top"
+                        src="IMG/paoQueijo.jpg"
+                        alt="Pão de Queijo">
+
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Pão de Queijo</h5>
+                        <p class="text-muted">R$ 8,00</p>
+                    </div>
+
+                    <div class="card-footer bg-white border-0 text-center pb-4">
+                        <a class="btn btn-dark"
+                            href="#"
+                            onclick="adicionarAoCarrinho('Pão de Queijo', 8.00, 'IMG/paoQueijo.jpg')">
+                            Adicionar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUTO -->
+            <div class="col-md-6 col-xl-3">
+                <div class="card h-100 shadow">
+
+                    <img class="card-img-top"
+                        src="IMG/cafeteria/cappuccino.jpg"
+                        alt="Cappuccino">
+
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Cappuccino</h5>
+                        <p class="text-muted">R$ 16,00</p>
+                    </div>
+
+                    <div class="card-footer bg-white border-0 text-center pb-4">
+                        <a class="btn btn-dark"
+                            href="#"
+                            onclick="adicionarAoCarrinho('Cappuccino', 16.00, 'IMG/cafeteria/cappuccino.jpg')">
+                            Adicionar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUTO -->
+            <div class="col-md-6 col-xl-3">
+                <div class="card h-100 shadow">
+
+                    <img class="card-img-top"
+                        src="IMG/cafeteria/mocha.jpg"
+                        alt="Mocha">
+
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Mocha</h5>
+                        <p class="text-muted">R$ 17,00</p>
+                    </div>
+
+                    <div class="card-footer bg-white border-0 text-center pb-4">
+                        <a class="btn btn-dark"
+                            href="#"
+                            onclick="adicionarAoCarrinho('Mocha', 17.00, 'IMG/cafeteria/mocha.jpg')">
+                            Adicionar
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="container py-5">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+                <img src="IMG/background.png"
+                    class="img-fluid rounded shadow">
+            </div>
+
+            <div class="col-lg-6 text-start">
+                <h2 class="fw-bold mb-4">Sobre Nós</h2>
+
+                <p class="text-light">
+                    A Mity's Coffee nasceu da paixão por cafés especiais
+                    e ambientes acolhedores.
+                </p>
+
+                <p class="text-light">
+                    Trabalhamos com grãos selecionados,
+                    receitas artesanais e atendimento de qualidade
+                    para transformar cada visita em uma experiência única.
+                </p>
+
+                <p class="text-light">
+                    Nossa missão é proporcionar momentos especiais
+                    através do melhor café da cidade.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- DIFERENCIAIS -->
+    <section class="container py-5">
+
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Por que escolher a Mity's?</h2>
+        </div>
+
+        <div class="row text-center g-4">
+
+            <div class="col-md-4">
+                <div class="bg-dark border rounded p-4 h-100 shadow">
+                    <h4>☕ Café Premium</h4>
+                    <p>
+                        Utilizamos apenas grãos selecionados
+                        e torrados artesanalmente.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="bg-dark border rounded p-4 h-100 shadow">
+                    <h4>🍰 Doces Artesanais</h4>
+                    <p>
+                        Sobremesas frescas preparadas diariamente.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="bg-dark border rounded p-4 h-100 shadow">
+                    <h4>🚚 Delivery Rápido</h4>
+                    <p>
+                        Entrega rápida e segura para toda a região.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- LOCALIZAÇÃO -->
+    <section class="container py-5 text-center">
+
+        <h2 class="fw-bold mb-4">Nossa Localização</h2>
+
+        <p class="lead">
+            📍 Avenida dos Cafés, 245 - Centro
+        </p>
+
+        <p class="text-light">
+            Funcionamos todos os dias das 07h às 22h.
+        </p>
+
+    </section>
+
+    <!-- CONTATO -->
+    <section class="container py-5">
+
+        <div class="bg-dark border rounded p-5 shadow">
+
+            <div class="text-center mb-4">
+                <h2 class="fw-bold">Contato</h2>
+            </div>
+
+            <div class="row text-center">
+
+                <div class="col-md-4">
+                    <h5>📞 Telefone</h5>
+                    <p>(18) 99999-9999</p>
+                </div>
+
+                <div class="col-md-4">
+                    <h5>📧 E-mail</h5>
+                    <p>contato@mityscoffee.com</p>
+                </div>
+
+                <div class="col-md-4">
+                    <h5>📱 Instagram</h5>
+                    <p>@mityscoffee</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black py-4 mt-5">
+
+        <div class="container text-center">
+
+            <p class="mb-1">
+                © 2026 Mity's Coffee - Todos os direitos reservados
+            </p>
+
+            <p class="text-secondary">
+                Entregas a partir de R$ 24,00 ☕
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
